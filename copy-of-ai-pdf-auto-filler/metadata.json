@@ -1,0 +1,5 @@
+{
+  "name": "Copy of AI PDF Auto-Filler",
+  "description": "An application that uses AI to automatically fill editable PDF forms. Upload your PDF templates and a CSV inventory file, provide deal information, and let the AI generate all your documents at once.",
+  "requestFramePermissions": []
+}
